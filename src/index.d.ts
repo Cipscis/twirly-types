@@ -5,6 +5,8 @@ export type { ExpandType } from './ExpandType';
 export type { ImmutableKeys } from './ImmutableKeys';
 export type { MutableKeys } from './MutableKeys';
 
+export type { KeysOfUnion } from './KeysOfUnion';
+
 export type { OptionalExcept } from './OptionalExcept';
 export type { RequiredExcept } from './RequiredExcept';
 
