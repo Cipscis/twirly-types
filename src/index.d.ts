@@ -6,6 +6,7 @@ export type { ImmutableKeys } from './ImmutableKeys';
 export type { MutableKeys } from './MutableKeys';
 
 export type { KeysOfUnion } from './KeysOfUnion';
+export type { MutableKeysOfUnion } from './MutableKeysOfUnion';
 
 export type { OptionalExcept } from './OptionalExcept';
 export type { RequiredExcept } from './RequiredExcept';
