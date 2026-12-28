@@ -1,0 +1,23 @@
+{
+	"include": ["src/**/*"],
+	"compilerOptions": {
+		// Standardises how type and non-type imports are treated
+		// https://www.typescriptlang.org/tsconfig#verbatimModuleSyntax
+		"verbatimModuleSyntax": true,
+		// Tell TypeScript every file is a module, so it doesn't have to figure it out
+		// https://www.typescriptlang.org/tsconfig#moduleDetection
+		"moduleDetection": "force",
+
+		// Don't require file extensions or relative paths in imports
+		// https://www.typescriptlang.org/tsconfig#moduleResolution
+		"moduleResolution": "bundler",
+		// This code is not compiled using `tsc`
+		// https://www.typescriptlang.org/tsconfig#noEmit
+		"noEmit": true,
+
+		// Include types for the latest ECMAScript features,
+		// and TypeScript's built-in utility types
+		// https://www.typescriptlang.org/tsconfig#lib
+		"lib": ["ESNext"]
+	}
+}

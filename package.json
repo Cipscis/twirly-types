@@ -1,0 +1,23 @@
+{
+	"name": "twirly-types",
+	"version": "1.0.0",
+	"description": "A set of utility types for TypeScript projects.",
+	"homepage": "https://github.com/Cipscis/twirly-types#readme",
+	"bugs": {
+		"url": "https://github.com/Cipscis/twirly-types/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Cipscis/twirly-types.git"
+	},
+	"license": "Hippocratic-2.1",
+	"author": "Brooke Hart",
+	"type": "module",
+	"main": "src/index.d.ts",
+	"scripts": {
+		"test": "tsc"
+	},
+	"devDependencies": {
+		"typescript": "^6.0.3"
+	}
+}
