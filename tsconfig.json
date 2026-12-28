@@ -1,5 +1,5 @@
 {
-	"include": ["src/**/*"],
+	"include": ["src/**/*", "test"],
 	"compilerOptions": {
 		// Standardises how type and non-type imports are treated
 		// https://www.typescriptlang.org/tsconfig#verbatimModuleSyntax

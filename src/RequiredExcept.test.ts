@@ -1,4 +1,4 @@
-import type { Equals, Expect } from './test';
+import type { Equals, Expect } from '../test';
 import type { RequiredExcept } from './RequiredExcept';
 
 type TestCase = Expect<Equals<

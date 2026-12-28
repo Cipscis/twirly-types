@@ -1,4 +1,4 @@
-import type { Equals, Expect } from './test';
+import type { Equals, Expect } from '../test';
 import type { MutableKeys } from './MutableKeys';
 
 type TestCase = Expect<Equals<

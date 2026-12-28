@@ -1,4 +1,4 @@
-import type { Identical } from './test';
+import type { Identical } from './Identical';
 
 /**
  * Extract the readonly keys of a type.

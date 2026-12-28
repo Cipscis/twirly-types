@@ -1,4 +1,4 @@
-import type { Equals, Expect } from './test';
+import type { Equals, Expect } from '../test';
 import type { DefaultsFor } from './DefaultsFor';
 
 type TestCase = Expect<Equals<

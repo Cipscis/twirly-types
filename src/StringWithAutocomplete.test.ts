@@ -1,4 +1,4 @@
-import type { Equals, Expect } from './test';
+import type { Equals, Expect } from '../test';
 import type { StringWithAutocomplete } from './StringWithAutocomplete';
 
 type TestCase = Expect<Equals<
