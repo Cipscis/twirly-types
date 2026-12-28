@@ -3,3 +3,4 @@ export type { EnumTypeOf } from './EnumTypeOf';
 export type { ExpandType } from './ExpandType';
 export type { OptionalKeys } from './OptionalKeys';
 export type { RequiredKeys } from './RequiredKeys';
+export type { WithOptional } from './WithOptional';
