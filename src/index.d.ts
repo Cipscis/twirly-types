@@ -9,3 +9,4 @@ export type { OptionalKeys } from './OptionalKeys';
 export type { RequiredKeys } from './RequiredKeys';
 
 export type { WithOptional } from './WithOptional';
+export type { WithRequired } from './WithRequired';
