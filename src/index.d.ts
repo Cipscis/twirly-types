@@ -1,7 +1,11 @@
 export type { DefaultsFor } from './DefaultsFor';
 export type { EnumTypeOf } from './EnumTypeOf';
 export type { ExpandType } from './ExpandType';
+
 export type { OptionalExcept } from './OptionalExcept';
+export type { RequiredExcept } from './RequiredExcept';
+
 export type { OptionalKeys } from './OptionalKeys';
 export type { RequiredKeys } from './RequiredKeys';
+
 export type { WithOptional } from './WithOptional';
